@@ -1,0 +1,5 @@
+1;Margaux;NOIRE;true
+2;Oscar;NOIRE;true
+3;Laura;BLEUE;true
+4;Ingrid;BLEUE;true
+5;Charles;NOIRE;false
