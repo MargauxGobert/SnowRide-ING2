@@ -1,4 +1,3 @@
-========================================================================
 PROJET SNOWRIDE - GESTION D'UN DOMAINE SKIABLE (ECE ING2 - S1 2026-2027)
 Équipe  Oscar LAMBRON, Laura COUELLAN, Margaux GOBERT
 ========================================================================
