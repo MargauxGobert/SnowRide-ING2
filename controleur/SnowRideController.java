@@ -9,6 +9,7 @@ import vue.VueConsole;
 /**
  * Contrôleur principal (pattern MVC) faisant le lien entre le modèle métier et la vue console.
  */
+
 public class SnowRideController {
     private static final int MAX_TENTATIVES_MDP = 3;
 
@@ -26,7 +27,7 @@ public class SnowRideController {
 
     /**
      * Charge les comptes skieurs sauvegardés dans data/skieurs.txt.
-     * Si aucun fichier n'existe encore, crée un jeu initial (Margaux, Oscar, Laura) et le sauvegarde.
+     * Si aucun fichier n'existe encore, crée un jeu initial(Margaux, Oscar, Laura) et le sauvegarde. Cependant pas de code pré initilaisé pour le créateur.
      */
     private void initialiserDonneesCommunaute() {
         Competition comp = new Competition("Défi Kilométrage Saison", "DISTANCE");
@@ -52,7 +53,7 @@ public class SnowRideController {
     }
 
     /**
-     * Boucle principale : demande d'abord le rôle (Utilisateur ou Créateur), puis gère la connexion/création.
+     * Boucle principale : demande d'abord le rôle (Utilisateur ou Créateur), puis gère la connexion/création (prénom ou mot de passe).
      */
     public void lancerMenuPrincipal() {
         boolean continuerProgramme = true;
