@@ -21,6 +21,7 @@ PROJET SNOWRIDE - GESTION D'UN DOMAINE SKIABLE (ECE ING2 - S1 2026-2027)
 - Mot de passe enregistré dans datacreateurs.txt  1234
 - Comptes skieurs pré-enregistrés (dataskieurs.txt)  Margaux, Oscar, Laura
 
+
 5. JEUX DE DONNÉES DISPONIBLES (dossier data)
 - datadomaine_fictif.txt                Domaine fictif de validation (6 lieux, 11 tronçons)
 - datasaint_gervais_megeve.txt          Domaine réel de référence des tests (6 lieux, 12 tronçons)
